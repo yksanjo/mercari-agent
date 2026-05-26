@@ -1,0 +1,8 @@
+{
+  "id": "mom-jeans",
+  "query": "ママジーンズ",
+  "price_max": 5000,
+  "price_min": 800,
+  "exclude_keywords": ["キッズ", "ジャンク", "汚れあり"],
+  "notes": "size M / W26-28, < 5y old, prefer light wash"
+}

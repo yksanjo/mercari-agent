@@ -1,0 +1,10 @@
+{
+  "id": "vintage-coach-bag",
+  "query": "オールドコーチ ショルダー",
+  "price_max": 8000,
+  "price_min": 1500,
+  "exclude_keywords": ["ジャンク", "破れ", "シミあり", "コピー"],
+  "notes": "old-coach shoulder bag, hunting solid leather examples under ¥8k.",
+  "llm_min_score": 7,
+  "llm_notes": "Looking for solid-leather vintage Coach (1990s-early 2000s era). Score high if: leather looks supple not cracked, hardware is brass not gold-plate-flaking, classic shapes (Court, Willis, Station bag). Score low if: synthetic leather, signature canvas logo print (those are common, not what we want), heavy wear on corners, knockoff signs (uneven stitching, wrong creed patch)."
+}

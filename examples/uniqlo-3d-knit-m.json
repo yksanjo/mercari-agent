@@ -1,0 +1,8 @@
+{
+  "id": "uniqlo-3d-knit-m",
+  "query": "ユニクロ 3Dニット M",
+  "price_max": 2500,
+  "price_min": 600,
+  "exclude_keywords": ["毛玉", "汚れ", "シミ", "穴あき"],
+  "notes": "Uniqlo 3D-knit pullover, size M, prefer 2022+ seasons, neutral colors."
+}

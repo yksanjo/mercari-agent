@@ -1,0 +1,31 @@
+{
+  "name": "mercari-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Scoped-budget shopping agent for Mercari JP. Watches search criteria, alerts via Telegram, optional auto-buy under hard caps.",
+  "bin": {
+    "mercari-agent": "src/cli.ts"
+  },
+  "scripts": {
+    "cli": "tsx src/cli.ts",
+    "watch": "tsx src/cli.ts watch",
+    "status": "tsx src/cli.ts status",
+    "probe": "tsx scripts/probe.ts",
+    "probe-dom": "tsx scripts/probe-dom.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.98.0",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "node-telegram-bot-api": "^0.66.0",
+    "playwright": "^1.60.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/node-telegram-bot-api": "^0.64.7",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
