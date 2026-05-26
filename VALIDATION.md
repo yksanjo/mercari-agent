@@ -1,27 +1,15 @@
-# Validation gate (originally drafted before v0.3)
+# Validation gate
 
-> **Note (2026-05-25):** v0.3 — auto-buy with three-layer safety gates,
-> `mercari-agent login`, price-drop re-notify — was shipped *ahead* of the
-> interviews below, per explicit user override of the
-> "Conversion is the bottleneck" rule.
->
-> The interviews still matter. Code does not validate demand; people do. The
-> only thing that changed is that the demo you show during the conversation
-> is now feature-complete enough to *actually buy something* in front of them
-> (with `CONFIRM_REAL_PURCHASES=1`) instead of just notifying. That's a more
-> persuasive demo — and a higher-stakes interview question.
+Goal: 3 in-person conversations with target users before further building.
+Determine whether anyone will say "yes, watch X for me" before another line of
+code is written. Cost: ~30 min × 3 = 90 min. Output: a build/kill decision
+on the next milestone.
 
-# Validation gate — before v0.4
+The agent is already feature-complete enough to demo end-to-end — login,
+notify, LLM-scored matches, capable auto-buy under hard caps. Adding more
+features before talking to real users is building on speculation.
 
-Goal: 3 in-person conversations with Tokyo-based women this week. Determine
-whether anyone will say "yes, watch X for me" before another line of code is
-written. Cost: ~30 min × 3 = 90 min of your time. Output: a build/kill decision
-on v0.3 (auto-buy via Playwright).
-
-This file exists because the conversion-bottleneck rule (your memory, set
-2026-05-25) directly applies: this build has zero warm distribution. The cost
-of validating with three real people is hours; the cost of guessing wrong and
-shipping v0.3 anyway is a week.
+Code does not validate demand; people do.
 
 ---
 
@@ -145,7 +133,7 @@ Run these after the demo. Take notes. Don't lead. If they go quiet, wait.
 
 ## After the 3 conversations
 
-Update the memory file `memory/project_mercari_agent.md` with:
+Update your notes with:
 - What each person said they'd watch for (the wedge candidates)
 - Did anyone hit Q5 paid-yes? Who? Why?
 - Pivot, kill, or build verdict.

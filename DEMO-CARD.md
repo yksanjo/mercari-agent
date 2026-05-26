@@ -71,4 +71,4 @@ Take notes. Don't argue with objections. Don't lead.
 ## After all 3 conversations
 
 Tally Q1+Q2+Q5 yes-votes. Decide per `VALIDATION.md` decision matrix.
-Update `memory/project_mercari_agent.md` with verdict.
+Record verdict in your notes.
